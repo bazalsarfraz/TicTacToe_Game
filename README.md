@@ -9,5 +9,5 @@
 - ⚡ Quick and intuitive gameplay
 
 # 🔗 Project Link
-Here is the link of project : https://bazalsarfraz-dev.github.io/TicTacToe_Game/
+Here is the link of project : https://bazalsarfraz.github.io/TicTacToe_Game/
   
